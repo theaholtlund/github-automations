@@ -7,7 +7,7 @@ Various scripts to perform analysis and operations on GitHub content.
 ### Create a Virtual Environment
 
 ```bash
-python3 -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 ```
 
@@ -29,5 +29,5 @@ GENERAL_GITHUB_LOGIN="YOUR-GITHUB-USERNAME"
 ### Run the Project Files
 
 ```bash
-python github-activity.py
+python commit-activity.py
 ```
